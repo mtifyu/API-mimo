@@ -1,0 +1,21 @@
+id,review_text,product_category,sentiment,topic
+1,Absolutely love this phone! Camera is stunning and battery lasts all day.,electronics,positive,camera battery
+2,Package arrived damaged and customer support never replied to my emails.,general,negative,package damage
+3,"It's okay for the price, nothing special but does the job.",home,neutral,value for money
+4,Worst purchase ever. Broke after two days of normal use.,electronics,negative,product durability
+5,Fast delivery and well packaged. Product exactly as described!,general,positive,shipping speed
+6,The material feels cheap and the stitching started coming apart immediately.,clothing,negative,material quality
+7,Great features but way too expensive for what you get.,electronics,negative,price value
+8,Customer service was helpful and resolved my issue quickly.,general,positive,customer service
+9,Not worth the money. Expected better quality for this brand.,home,negative,material quality
+10,"Perfect fit, comfortable fabric, and looks exactly like the photos.",clothing,positive,fit and fabric
+11,Shipping took 3 weeks! Product is fine but the wait was unacceptable.,general,negative,shipping speed
+12,Battery drains super fast and the screen freezes randomly.,electronics,negative,battery and screen
+13,"Good value, works as expected, no complaints so far.",home,positive,general quality
+14,The color is different from the website and return process is a nightmare.,clothing,negative,color and return
+15,Impressed with the build quality and attention to detail.,electronics,positive,build quality
+16,Overpriced and underwhelming. Save your money.,general,negative,value for money
+17,Easy to set up and works flawlessly. Highly recommend!,home,positive,setup and performance
+18,"Sizing runs small, had to return and reorder a larger size.",clothing,negative,sizing
+19,The app connectivity is buggy and customer support was no help.,electronics,negative,app connectivity
+20,"Solid product, fair price, fast shipping. What more could you want?",general,positive,product quality
